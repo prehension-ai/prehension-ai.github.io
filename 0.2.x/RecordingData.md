@@ -36,6 +36,15 @@ For every config, you'll need to include a 'Null' gesture - this is the gesture 
 
 Once you've got your config set up, press play in the recording scene. Once the scene loads you should see a panel with buttons for each of the gestures you created in your config.
 
+<div class="callout" markdown="1">
+<p class="callout-title">Mac Only</p>
+Since live preview from within Unity's Editor doesn't work on Mac, you'll instead see a few menu options under Prehension:
+
+![Mac Specific Data Recording Options](./macspecificrecording.png)
+
+Simply hit 'Build and Run Data Recording App' to build the DataRecording Scene to your headset. Record your data with the same steps as follows, and then when you're done hit 'Import Samples From Device'.
+</div>
+
 **Quick tip**: There's currently a small bug that stops the hand selection rays from working correctly unless your hands are visible to the tracking cameras when you fire up the scene. Just make sure to hold them in front of you when you press play!
 
 ![Choosing a gesture to record samples for](../recordgesture.jpg)
@@ -54,6 +63,11 @@ Hand position is recorded with respect to your head, both during sample recordin
 'Null' samples should include a variety of movements - some moving, some more still, different hand poses, etc. Your choice of what sorts of samples to include here is extremely impactful - for more info on recording null samples correctly, see [Model Tuning](./ModelTuning.md).
 
 Once you're happy with your recordings, quit the scene and return to the Inspector view of the Prehension config.
+
+<div class="callout" markdown="1">
+<p class="callout-title">Mac Only</p>
+If you recorded in-headset, now is the time to hit **Prehension > Import Samples From Device** to grab the samples you recorded and include them in your project. This workflow has the additional benefit of ensuring interoperability with Windows machines.
+</div>
 
 At the bottom of the inspector are 3 buttons, 2 of which are relevant for us right now. The first thing you'll need to do is upload your gesture samples to the database. This should be pretty quick, maybe a few seconds. Note that you'll need to do this every time you record new samples.
 
