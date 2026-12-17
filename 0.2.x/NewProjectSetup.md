@@ -33,7 +33,7 @@ With the Prehension SDK you should have a new menu button in your menu bar. Choo
 
 <div class="callout callout-important" markdown="1">
 <p class="callout-title">Important</p>
-Alex should have given you an api key, a project name, and a project id - if he didn’t, ask him. Once you have them, fill them in to the appropriate fields in `PrehensionProjectDetails.json`
+You'll need an api key, a project name, and a project id. If you started a [free trial](https://prehensionai.com/trial.html), you got all three on the page you opened from your confirmation email - copy them from there. Otherwise, they should have been sent to you directly, and if they weren't, email us at info@prehensionai.com. Once you have them, fill them in to the appropriate fields in `PrehensionProjectDetails.json`
 </div>
 
 When you run Setup Project you may also get a log message about needing to install TMP Essentials. If you do, follow the instructions! They're needed for the data recording process.
