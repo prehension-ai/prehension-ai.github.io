@@ -4,6 +4,7 @@
     <meta charset='utf-8'>
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width,maximum-scale=2">
+    <link rel="canonical" href="{{ page.url | absolute_url }}">
     <link rel="stylesheet" type="text/css" media="screen" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
     <title>{{ page.title | default: site.title }}</title>
     <style>
@@ -221,7 +222,7 @@
             <p class="sidebar-section-label">Version</p>
             <select onchange="window.location.href=this.value" aria-label="Select version">
               {% for v in site.data.versions %}
-                {% if page_slug != '' %}
+                {% if page_slug and page_slug != '' %}
                   {% assign target_url = '/' | append: v.id | append: '/' | append: page_slug | append: '/' %}
                 {% else %}
                   {% assign target_url = '/' | append: v.id | append: '/' %}
